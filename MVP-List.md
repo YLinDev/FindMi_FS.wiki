@@ -4,17 +4,26 @@ FindMi, a Zillow clone, is a real estate listing page that allow users to search
 
 ### 2. New account creation, login, guest/demo login (2days)
 * Users will be able to sign up, sign in, and log out
+* Users will not be able to create or modify listings without logging in 
+* Users will be allow to view listings without logging in, however, favorite listings will not work without logging in
 * Users will be able to use the demo user login to test out the site 
-* Users will not be able to create or modify listings without logging in
 
 ### 3. Listings (2days)
-* Users will be able to CRUD listings
+* Users can CREATE new listings
+* Users can READ listings
+* Users can UPDATE listings (if they are the owner of the listing)
+* Users can DELETE listings (if they are the owner of the listing)
 
 ### 4. Favorites (2days)
-* Users will be able to CRUD Favorites 
+* Users can CREATE new favorites
+* Users can READ favorites
+* Users can UPDATE favorites (if they are the owner of the listing)
+* Users can DELETE favorites (if they are the owner of the listing)
 
 ### 5. Map (2days)
-* Users will be able to see houses via Google Maps
+* Users can use location setting enabled to search listings nearby
+* Users can navigate the listings inside Google Maps
+* Users can enter a city/zip/state to search listings via Google Maps
 
 ### 6. Search (2days)
 * Users will be able to search by location and with filters

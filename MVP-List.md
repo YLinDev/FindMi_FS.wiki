@@ -1,6 +1,6 @@
 FindMi, a Zillow clone, is a real estate listing page that allow users to search listings of homes for sale within a vicinity and also allows users to create new listings and save favorite listings.  
 
-### 1. Hosting on Render (0.5 day)
+### 1. Hosting on Render (0.5days)
 
 ### 2. New account creation, login, guest/demo login (2days)
 * Users will be able to sign up, sign in, and log out
@@ -28,11 +28,17 @@ FindMi, a Zillow clone, is a real estate listing page that allow users to search
 ### 6. Search (2days)
 * Users will be able to search by location
 * Users will be able to filter by: 
-** Price 
-** Number of bedrooms
-** Number of bathrooms
-** Home type
-** For Sale / For Rent / Sold 
+  * Price 
+  * Number of bedrooms
+  * Number of bathrooms
+  * Home type
+  * For Sale / For Rent / Sold 
+
+### 7. Readme (0.5days)
+
+### 8. Bonus - Ask a Question
+* Users can ask questions on a listing
+* Users can answer questions on a listing
 
 
 

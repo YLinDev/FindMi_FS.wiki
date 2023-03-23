@@ -28,11 +28,11 @@ FindMi, a Zillow clone, is a real estate listing page that allow users to search
 ### 6. Search (2days)
 * Users will be able to search by location
 * Users will be able to filter by: 
-1. Price 
-2. Number of bedrooms
-3. Number of bathrooms
-4. Home type
-5. For Sale / For Rent / Sold 
+> 1. Price 
+> 2. Number of bedrooms
+> 3. Number of bathrooms
+> 4. Home type
+> 5. For Sale / For Rent / Sold 
 
 
 

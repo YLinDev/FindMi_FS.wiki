@@ -1,2 +1,2 @@
-Postgres Design Schema
-# users
+# Postgres Design Schema
+## users

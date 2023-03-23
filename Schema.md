@@ -1,4 +1,11 @@
-# Postgres Design Schema
+# Postgres Database Schema
 ## `users`
 
-|column name | data type | details 
+| **column name**  | **data type** | **details**               |
+|-------------------|---------------|---------------------------|
+| `id`              | string        | not null, primary key     |
+| `email`           | string        | not null, indexed, unique |
+| `password_digest` | string        | not null                  |
+| `session_token`   | string        | not null, indexed, unique |
+| `create_at`       | datetime      | not null                  |
+| `updated_at`      | datetime      | not null                  |

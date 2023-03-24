@@ -53,3 +53,9 @@
 | `listing_id`    | bigint        | not null, indexed, foreign_key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+
+* `saver_id` === `user.id`
+* `listing_id` === `listing.id`
+* index on `[saver_id, listing_id], unique: true`
+* `belongs_to :owner`
+* `belongs_to :listing`

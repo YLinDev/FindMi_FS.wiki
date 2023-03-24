@@ -10,5 +10,5 @@
 | `create_at`       | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `email, unique: true`
+* index on `session_token, unique: true`

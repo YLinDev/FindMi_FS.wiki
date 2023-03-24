@@ -1,9 +1,9 @@
 # Postgres Database Schema
 ## `users`
 
-| **column name**  | **data type** | **details**               |
+| **Column Name**  | **Data Type** | **Details**               |
 |-------------------|---------------|---------------------------|
-| `id`              | string        | not null, primary key     |
+| `id`              | bigint        | not null, primary key     |
 | `email`           | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
@@ -12,3 +12,30 @@
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* has_many :listings
+* has_many :favorites
+
+## `listings`
+
+| **Column Name**   | **Data Type** | **Details**                    |
+|-------------------|---------------|--------------------------------|
+| `id`              | bigint        | not null, primary key          |
+| `price`           | float         | not null                       |
+| `bedrooms`        | integer       | not null                       |
+| `bathrooms`       | integer       | not null                       |
+| `sqft`            | integer       | not null                       |
+| `address`         | string        | not null                       |
+| `listing_type`    | string        | not null                       |
+| `year_built`      | string        | not null                       |
+| `description`     | text          | not null                       |
+| `condo`           | boolean       | not null                       |
+| `air_cond`        | string        | not null                       |
+| `parking`         | string        | not null                       |
+| `monthly_hoa_fee` | float         | not null                       |
+| `price/sqft`      | integer       | not null                       |
+| `overview`        | string        | not null                       |
+| `views`           | integer       | not null                       |
+| `saves`           | integer       | not null                       |
+| `owner_id`        | integer       | not null, indexed, foreign_key |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |

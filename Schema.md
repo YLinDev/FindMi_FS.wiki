@@ -3,7 +3,7 @@
 
 | **Column Name**  | **Data Type** | **Details**               |
 |-------------------|---------------|---------------------------|
-| `id`              | bigint        | not null, primary key     |
+| `id`              | bigint        | not null, primary_key     |
 | `email`           | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
@@ -19,7 +19,7 @@
 
 | **Column Name**   | **Data Type** | **Details**                    |
 |-------------------|---------------|--------------------------------|
-| `id`              | bigint        | not null, primary key          |
+| `id`              | bigint        | not null, primary_key          |
 | `price`           | float         | not null                       |
 | `bedrooms`        | integer       | not null                       |
 | `bathrooms`       | integer       | not null                       |

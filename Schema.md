@@ -43,3 +43,13 @@
 * `owner_id` === `user.id`
 * index on `owner_id`
 * `belongs_to :owner`
+
+## `favorites`
+
+| **Column Name** | **Data Type** | **Details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | bigint        | not null, primary_key          |
+| `saver_id`      | bigint        | not null, indexed, foreign_key |
+| `listing_id`    | bigint        | not null, indexed, foreign_key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |

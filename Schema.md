@@ -39,3 +39,7 @@
 | `owner_id`        | integer       | not null, indexed, foreign_key |
 | `created_at`      | datetime      | not null                       |
 | `updated_at`      | datetime      | not null                       |
+
+* `owner_id` === `user.id`
+* index on `owner_id`
+* `belongs_to :owner`

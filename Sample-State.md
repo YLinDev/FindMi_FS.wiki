@@ -85,5 +85,3 @@
         session_token: "BCrypt_session_token"
     }
 }
-
-```js

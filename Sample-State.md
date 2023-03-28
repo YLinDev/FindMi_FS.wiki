@@ -51,7 +51,7 @@
 		       price_per_sqft: 500,
 		       overview: "Make this yours, situated in a lovely neighborhood and nearby all transportation"
 		       views: 10,
-		       saves 5,
+		       saves: 5,
 		       owner_id: 2 
 		   }
 	},

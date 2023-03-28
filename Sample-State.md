@@ -23,13 +23,13 @@
 		       address: '123 Main Street New York, NY 10001',
 		       listing_type: 'sale',
 		       year_built: '2000',
-		       description: "2 bed, 2 bath in the middle of the city"
+		       description: "2 bed, 2 bath in the middle of the city",
 		       condo: false,
 		       air_cond: 'window',
 		       parking: '1 garage',
 		       monthly_hoa_fee: 0,
 		       price_per_sqft: 125,
-		       overview: "Very nice home, don't miss this great home near the train station"
+		       overview: "Very nice home, don't miss this great home near the train station",
 		       views: 1,
 		       saves: 1,
 		       owner_id: 1 
@@ -43,13 +43,13 @@
 		       address: '321 Main Street New York, NY 10001',
 		       listing_type: 'sale',
 		       year_built: '2007',
-		       description: "3 bed, 2 bath with great view of the city"
+		       description: "3 bed, 2 bath with great view of the city",
 		       condo: false,
 		       air_cond: 'window',
 		       parking: 'none',
 		       monthly_hoa_fee: 500,
 		       price_per_sqft: 500,
-		       overview: "Make this yours, situated in a lovely neighborhood and nearby all transportation"
+		       overview: "Make this yours, situated in a lovely neighborhood and nearby all transportation",
 		       views: 10,
 		       saves: 5,
 		       owner_id: 2 

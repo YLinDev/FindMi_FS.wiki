@@ -82,6 +82,6 @@
 
     session: {
         currentUserId: 213,
-        sessionToken: "BCryptSessionToken"
+        sessionToken: "BCrypt_session_token"
     }
 }

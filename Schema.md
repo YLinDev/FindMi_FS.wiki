@@ -32,7 +32,7 @@
 | `air_cond`        | string        | not null                       |
 | `parking`         | string        | not null                       |
 | `monthly_hoa_fee` | float         | not null                       |
-| `price/sqft`      | integer       | not null                       |
+| `price_per_sqft`      | integer       | not null                       |
 | `overview`        | string        | not null                       |
 | `views`           | integer       | not null                       |
 | `saves`           | integer       | not null                       |

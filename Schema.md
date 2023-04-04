@@ -42,7 +42,7 @@
 
 * `owner_id` === `user.id`
 * index on `owner_id`
-* `belongs_to :owner`
+* `belongs_to :user`
 
 ## `favorites`
 
